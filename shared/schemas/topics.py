@@ -1,0 +1,6 @@
+RAW_TOPIC = "iq.raw"
+FEAT_TOPIC = "iq.features"
+SEP_TOPIC = "iq.separated"
+MOD_TOPIC = "iq.mod_predictions"
+CLS_TOPIC = "iq.classic_predictions"
+OPS_TOPIC = "ops.metrics"

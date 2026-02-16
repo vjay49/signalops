@@ -1,0 +1,5 @@
+.env
+.env.docker
+.env.host
+/.venv/
+/.ruff_cache/
